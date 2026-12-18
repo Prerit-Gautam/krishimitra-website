@@ -20,7 +20,7 @@ const TestimonialsSection: React.FC = () => {
     { 
       name: "Ganga Tamang",
       role: "Farmer from Nuwakot",
-      quote: "I've thrown away my vegetables so many times because the traders wouldn't pay me fairly. Sometimes, I didn't even recover 10% of what I spent to grow them. It felt pointless to sell. If KrishiMitra can give us access to a digital marketplace, we'll know exactly who to sell to and at a fair price. That would make a big difference in my income."
+      quote: "I've thrown away my vegetables so many times because the traders wouldn't pay me fairly. Sometimes, I didn't even recover 5% of what I spent to grow them. It felt pointless to sell. If KrishiMitra can give us access to a digital marketplace, we'll know exactly who to sell to and at a fair price. That would make a big difference in my income."
     },
     {
       name: "Bhagwan Poudel",
