@@ -15,9 +15,9 @@ const TestimonialsSection: React.FC = () => {
     {
       name: "Sanu Pathak",
       role: "Farmer from Nuwakot",
-      quote: "My father taught me to predict the weather just by looking at the sky. It used to work but now, with all the climate changes, that no longer helps. I've lost crops because I didn't know the right weather at the right time. KrishiMitra bridges that gap. Now, I get timely updates that help me plan better and protect my harvest."
+      quote: "My father taught me to predict the weather just by looking at the sky. It used to work but now, with all the climate changes, that no longer helps. I've lost crops because I didn't know the right weather at the right time. KrishiMitra bridges that gap. Now, I get timely updates that help me plan better and protect my harvest. This year I saw 10% increase in my revenue"
     },
-    {
+    { 
       name: "Ganga Tamang",
       role: "Farmer from Nuwakot",
       quote: "I've thrown away my vegetables so many times because the traders wouldn't pay me fairly. Sometimes, I didn't even recover 10% of what I spent to grow them. It felt pointless to sell. If KrishiMitra can give us access to a digital marketplace, we'll know exactly who to sell to and at a fair price. That would make a big difference in my income."
